@@ -1,7 +1,8 @@
 {
   "name": "drupal-auth-frontend",
-  "private": true,
   "version": "1.0.0",
+  "description": "TypeScript Vite frontend with Lit web components for Drupal authentication flows.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
