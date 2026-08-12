@@ -6,12 +6,15 @@ Vite + TypeScript frontend using Lit web components. It talks to the Drupal back
 
 The frontend is a multi-page Vite app. Each page mounts one Lit web component, and all backend calls go through one API service.
 
+Tracked source layout:
+
 ```text
 frontend/
 	package.json
+	package-lock.json
 	vite.config.ts
 	tsconfig.json
-	.env
+	.env.example
 	index.html
 	register.html
 	login.html
@@ -29,6 +32,15 @@ frontend/
 			forgot-password.ts
 			reset-password.ts
 			dashboard.ts
+```
+
+Generated or local-only files ignored by Git:
+
+```text
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
 ```
 
 ### Frontend Responsibilities
@@ -59,6 +71,7 @@ register.html or login.html
 ```powershell
 Set-Location C:\xampp\htdocs\drupal\frontend
 npm install
+Copy-Item .env.example .env
 npm run dev
 ```
 
